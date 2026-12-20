@@ -1098,14 +1098,16 @@ export const LEGWEAR_OPTIONS: string[] = [
 export const MASTER_STYLE_PREFIX = 
   "Hyper-stylized Pop Art, Street Art, and Neo-Surrealist mixed-media illustration on textured urban heavy cotton paper and weathered concrete wall surface. Bold screenprint halftones, Ben-Day dots, razor-sharp multi-layer stencil cuts, wheatpaste poster tears, expressive acrylic spray paint drips, and oil stick neo-expressionist scribbles reminiscent of Andy Warhol, Roy Lichtenstein, Keith Haring, Basquiat, Banksy, KAWS, Shepard Fairey, and René Magritte. High-impact graphic contrast with vibrant halftone cyan, seafoam teal, acid pop accents, stark ink outlines, and exposed raw paper grain. Crisp street-gallery aesthetic, tactile paint splatter, halftone registration marks, and ample negative space. Scene: ";
 
-export const DEFAULT_CLI_PARAMS = '--chaos 99 --raw --profile a96bwng 22wydg9 --stylize 999 --hd --ar 3:4';
+export const DEFAULT_CLI_PARAMS = '--chaos 99 --raw --profile a96bwng 22wydg9 --stylize 999 --hd --ar 3:4 --v 9';
 
 export const CLI_PRESET_CHIPS: { label: string; value: string }[] = [
-  { label: 'DEFAULT MASTER PRESET', value: '--chaos 99 --raw --profile a96bwng 22wydg9 --stylize 999 --hd' },
-  { label: 'PROFILE A ONLY (a96bwng)', value: '--chaos 99 --raw --profile a96bwng --stylize 999 --hd' },
-  { label: 'PROFILE B ONLY (22wydg9)', value: '--chaos 99 --raw --profile 22wydg9 --stylize 999 --hd' },
-  { label: 'CONTROLLED CHAOS (35)', value: '--chaos 35 --raw --profile a96bwng 22wydg9 --stylize 750 --hd' },
-  { label: 'VERTICAL PRINT (--ar 3:4)', value: '--chaos 99 --raw --profile a96bwng 22wydg9 --stylize 999 --hd --ar 3:4' },
+  { label: 'DEFAULT MASTER PRESET (--v 9)', value: '--chaos 99 --raw --profile a96bwng 22wydg9 --stylize 999 --hd --v 9' },
+  { label: 'MOODBOARD P-RO (84rfprl)', value: '--chaos 99 --raw --profile 84rfprl --stylize 999 --hd --ar 3:4 --v 9' },
+  { label: 'MASTER + P-RO (a96bwng 22wydg9 84rfprl)', value: '--chaos 99 --raw --profile a96bwng 22wydg9 84rfprl --stylize 999 --hd --ar 3:4 --v 9' },
+  { label: 'PROFILE A ONLY (a96bwng)', value: '--chaos 99 --raw --profile a96bwng --stylize 999 --hd --v 9' },
+  { label: 'PROFILE B ONLY (22wydg9)', value: '--chaos 99 --raw --profile 22wydg9 --stylize 999 --hd --v 9' },
+  { label: 'CONTROLLED CHAOS (35)', value: '--chaos 35 --raw --profile a96bwng 22wydg9 --stylize 750 --hd --v 9' },
+  { label: 'VERTICAL PRINT (--ar 3:4 --v 9)', value: '--chaos 99 --raw --profile a96bwng 22wydg9 --stylize 999 --hd --ar 3:4 --v 9' },
 ];
 
 export const POP_FINISHER_SUFFIX =
